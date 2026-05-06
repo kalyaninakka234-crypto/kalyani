@@ -35,6 +35,7 @@ public class TestCases {
     @Test
     public void testCase01() {
         // 1.navigation to the form
+        //google form 
         System.out.println("Opening Google Form");
         driver.get("https://forms.gle/wjPkzeSEk1CM7KgGA");
         // 2. textbox

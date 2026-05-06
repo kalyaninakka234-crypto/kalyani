@@ -5,160 +5,236 @@
             "RESPONSE": null
         },
         {
-            "COMMAND": "[1778079642.263][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND InitSession {\n   \"capabilities\": {\n      \"firstMatch\": [ {\n         \"browserName\": \"chrome\",\n         \"goog:chromeOptions\": {\n            \"args\": [ \"--remote-allow-origins=*\" ],\n            \"binary\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\n            \"extensions\": [  ]\n         },\n         \"goog:loggingPrefs\": {\n            \"browser\": \"ALL\",\n            \"driver\": \"ALL\"\n         }\n      } ]\n   }\n}\n",
-            "RESPONSE": "[1778079643.672][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE InitSession {\n   \"capabilities\": {\n      \"acceptInsecureCerts\": false,\n      \"browserName\": \"chrome\",\n      \"browserVersion\": \"147.0.7727.138\",\n      \"chrome\": {\n         \"chromedriverVersion\": \"147.0.7727.117 (474cc805edd6b22006509896c910f6b6da2427ad-refs/branch-heads/7727_111@{#4})\",\n         \"userDataDir\": \"C:\\\\Users\\\\ADMIN\\\\AppData\\\\Local\\\\Temp\\\\scoped_dir13696_900388801\"\n      },\n      \"fedcm:accounts\": true,\n      \"goog:chromeOptions\": {\n         \"debuggerAddress\": \"localhost:54329\"\n      },\n      \"goog:processID\": 19672,\n      \"networkConnectionEnabled\": false,\n      \"pageLoadStrategy\": \"normal\",\n      \"platformName\": \"windows\",\n      \"proxy\": {\n      },\n      \"setWindowRect\": true,\n      \"strictFileInteractability\": false,\n      \"timeouts\": {\n         \"implicit\": 0,\n         \"pageLoad\": 300000,\n         \"script\": 30000\n      },\n      \"unhandledPromptBehavior\": \"dismiss and notify\",\n      \"webauthn:extension:credBlob\": true,\n      \"webauthn:extension:largeBlob\": true,\n      \"webauthn:extension:minPinLength\": true,\n      \"webauthn:extension:prf\": true,\n      \"~~~\": \"...\"\n   },\n   \"sessionId\": \"a8cdd587e8cf99d96f3cc93508c2d24d\"\n}\n"
+            "COMMAND": "[1778086645.059][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND InitSession {\n   \"capabilities\": {\n      \"firstMatch\": [ {\n         \"browserName\": \"chrome\",\n         \"goog:chromeOptions\": {\n            \"args\": [ \"--remote-allow-origins=*\" ],\n            \"binary\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\n            \"extensions\": [  ]\n         },\n         \"goog:loggingPrefs\": {\n            \"browser\": \"ALL\",\n            \"driver\": \"ALL\"\n         }\n      } ]\n   }\n}\n",
+            "RESPONSE": "[1778086646.533][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE InitSession {\n   \"capabilities\": {\n      \"acceptInsecureCerts\": false,\n      \"browserName\": \"chrome\",\n      \"browserVersion\": \"147.0.7727.138\",\n      \"chrome\": {\n         \"chromedriverVersion\": \"147.0.7727.117 (474cc805edd6b22006509896c910f6b6da2427ad-refs/branch-heads/7727_111@{#4})\",\n         \"userDataDir\": \"C:\\\\Users\\\\ADMIN\\\\AppData\\\\Local\\\\Temp\\\\scoped_dir19064_1728977555\"\n      },\n      \"fedcm:accounts\": true,\n      \"goog:chromeOptions\": {\n         \"debuggerAddress\": \"localhost:60370\"\n      },\n      \"goog:processID\": 16832,\n      \"networkConnectionEnabled\": false,\n      \"pageLoadStrategy\": \"normal\",\n      \"platformName\": \"windows\",\n      \"proxy\": {\n      },\n      \"setWindowRect\": true,\n      \"strictFileInteractability\": false,\n      \"timeouts\": {\n         \"implicit\": 0,\n         \"pageLoad\": 300000,\n         \"script\": 30000\n      },\n      \"unhandledPromptBehavior\": \"dismiss and notify\",\n      \"webauthn:extension:credBlob\": true,\n      \"webauthn:extension:largeBlob\": true,\n      \"webauthn:extension:minPinLength\": true,\n      \"webauthn:extension:prf\": true,\n      \"~~~\": \"...\"\n   },\n   \"sessionId\": \"f5bdf339399fb3657fc68ab7054af6ee\"\n}\n"
         },
         {
-            "COMMAND": "[1778079644.150][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND MaximizeWindow {\n}\n",
-            "RESPONSE": "[1778079644.300][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE MaximizeWindow {\n   \"height\": 696,\n   \"width\": 1296,\n   \"x\": -7,\n   \"y\": -7\n}\n"
+            "COMMAND": "[1778086647.171][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND MaximizeWindow {\n}\n",
+            "RESPONSE": "[1778086647.359][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE MaximizeWindow {\n   \"height\": 696,\n   \"width\": 1296,\n   \"x\": -7,\n   \"y\": -7\n}\n"
         },
         {
-            "COMMAND": "[1778079644.344][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND Navigate {\n   \"url\": \"https://forms.gle/wjPkzeSEk1CM7KgGA\"\n}\n",
-            "RESPONSE": "[1778079646.338][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE Navigate\n"
+            "COMMAND": "[1778086647.408][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND Navigate {\n   \"url\": \"https://forms.gle/wjPkzeSEk1CM7KgGA\"\n}\n",
+            "RESPONSE": "[1778086649.211][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE Navigate\n"
         },
         {
-            "COMMAND": "[1778079646.361][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//input[@type='text']\"\n}\n",
-            "RESPONSE": "[1778079646.389][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.8\"\n}\n"
+            "COMMAND": "[1778086649.238][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//input[@type='text']\"\n}\n",
+            "RESPONSE": "[1778086649.271][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.8\"\n}\n"
         },
         {
-            "COMMAND": "[1778079646.436][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND IsElementEnabled {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.8\"\n}\n",
-            "RESPONSE": "[1778079646.450][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE IsElementEnabled true\n"
+            "COMMAND": "[1778086649.364][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND IsElementEnabled {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.8\"\n}\n",
+            "RESPONSE": "[1778086649.377][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE IsElementEnabled false\n"
         },
         {
-            "COMMAND": "[1778079646.455][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND ClickElement {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.8\"\n}\n",
-            "RESPONSE": "[1778079646.594][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE ClickElement\n"
+            "COMMAND": "[1778086650.067][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//input[@type='text']\"\n}\n",
+            "RESPONSE": "[1778086650.294][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.8\"\n}\n"
         },
         {
-            "COMMAND": "[1778079646.620][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND TypeElement {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.8\",\n   \"text\": \"Crio Learner\",\n   \"value\": [ \"C\", \"r\", \"i\", \"o\", \" \", \"L\", \"e\", \"a\", \"r\", \"n\", \"e\", \"r\" ]\n}\n",
-            "RESPONSE": "[1778079646.798][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE TypeElement\n"
+            "COMMAND": "[1778086650.353][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND IsElementEnabled {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.8\"\n}\n",
+            "RESPONSE": "[1778086650.384][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE IsElementEnabled true\n"
         },
         {
-            "COMMAND": "[1778079646.807][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//textarea[@class='KHxj8b tL9Q4c']\"\n}\n",
-            "RESPONSE": "[1778079646.826][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.9\"\n}\n"
+            "COMMAND": "[1778086650.399][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND ClickElement {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.8\"\n}\n",
+            "RESPONSE": "[1778086650.673][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE ClickElement\n"
         },
         {
-            "COMMAND": "[1778079646.854][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND IsElementEnabled {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.9\"\n}\n",
-            "RESPONSE": "[1778079646.865][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE IsElementEnabled true\n"
+            "COMMAND": "[1778086650.712][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND TypeElement {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.8\",\n   \"text\": \"Crio Learner\",\n   \"value\": [ \"C\", \"r\", \"i\", \"o\", \" \", \"L\", \"e\", \"a\", \"r\", \"n\", \"e\", \"r\" ]\n}\n",
+            "RESPONSE": "[1778086650.876][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE TypeElement\n"
         },
         {
-            "COMMAND": "[1778079646.871][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND ClickElement {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.9\"\n}\n",
-            "RESPONSE": "[1778079646.986][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE ClickElement\n"
+            "COMMAND": "[1778086650.883][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//textarea[@class='KHxj8b tL9Q4c']\"\n}\n",
+            "RESPONSE": "[1778086650.900][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.9\"\n}\n"
         },
         {
-            "COMMAND": "[1778079646.995][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND TypeElement {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.9\",\n   \"text\": \"I want to be the best QA Engineer! 1778079646\",\n   \"value\": [ \"I\", \" \", \"w\", \"a\", \"n\", \"t\", \" \", \"t\", \"o\", \" \", \"b\", \"e\", \" \", \"t\", \"h\", \"e\", \" \", \"b\", \"e\", \"s\", \"t\", \" \", \"Q\", \"A\", \" \", \"E\", \"n\", \"g\", \"i\", \"n\", \"e\", \"e\", \"r\", \"!\", \" \", \"1\", \"7\", \"7\", \"8\", \"0\", \"7\", \"9\", \"6\", \"4\", \"6\" ]\n}\n",
-            "RESPONSE": "[1778079647.303][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE TypeElement\n"
+            "COMMAND": "[1778086650.928][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND IsElementEnabled {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.9\"\n}\n",
+            "RESPONSE": "[1778086650.937][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE IsElementEnabled true\n"
         },
         {
-            "COMMAND": "[1778079647.317][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='radio']\"\n}\n",
-            "RESPONSE": "[1778079647.408][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.25\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.26\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.27\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.28\"\n} ]\n"
+            "COMMAND": "[1778086650.944][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND ClickElement {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.9\"\n}\n",
+            "RESPONSE": "[1778086651.044][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE ClickElement\n"
         },
         {
-            "COMMAND": "[1778079647.423][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND GetElementText {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.25\"\n}\n",
-            "RESPONSE": "[1778079647.524][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE GetElementText \"\"\n"
+            "COMMAND": "[1778086651.058][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND TypeElement {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.9\",\n   \"text\": \"I want to be the best QA Engineer! 1778086650\",\n   \"value\": [ \"I\", \" \", \"w\", \"a\", \"n\", \"t\", \" \", \"t\", \"o\", \" \", \"b\", \"e\", \" \", \"t\", \"h\", \"e\", \" \", \"b\", \"e\", \"s\", \"t\", \" \", \"Q\", \"A\", \" \", \"E\", \"n\", \"g\", \"i\", \"n\", \"e\", \"e\", \"r\", \"!\", \" \", \"1\", \"7\", \"7\", \"8\", \"0\", \"8\", \"6\", \"6\", \"5\", \"0\" ]\n}\n",
+            "RESPONSE": "[1778086651.345][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE TypeElement\n"
         },
         {
-            "COMMAND": "[1778079647.540][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND GetElementText {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.26\"\n}\n",
-            "RESPONSE": "[1778079647.559][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE GetElementText \"\"\n"
+            "COMMAND": "[1778086651.362][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='radio']\"\n}\n",
+            "RESPONSE": "[1778086651.472][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.25\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.26\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.27\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.28\"\n} ]\n"
         },
         {
-            "COMMAND": "[1778079647.573][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND GetElementText {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.27\"\n}\n",
-            "RESPONSE": "[1778079647.602][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE GetElementText \"\"\n"
+            "COMMAND": "[1778086651.507][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND GetElementText {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.25\"\n}\n",
+            "RESPONSE": "[1778086651.667][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE GetElementText \"\"\n"
         },
         {
-            "COMMAND": "[1778079647.615][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND GetElementText {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.28\"\n}\n",
-            "RESPONSE": "[1778079647.636][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE GetElementText \"\"\n"
+            "COMMAND": "[1778086651.697][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND GetElementText {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.26\"\n}\n",
+            "RESPONSE": "[1778086651.938][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE GetElementText \"\"\n"
         },
         {
-            "COMMAND": "[1778079647.641][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='checkbox']\"\n}\n",
-            "RESPONSE": "[1778079647.675][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.29\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.30\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.31\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.32\"\n} ]\n"
+            "COMMAND": "[1778086651.991][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND GetElementText {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.27\"\n}\n",
+            "RESPONSE": "[1778086652.095][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE GetElementText \"\"\n"
         },
         {
-            "COMMAND": "[1778079647.685][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND GetElementText {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.29\"\n}\n",
-            "RESPONSE": "[1778079647.744][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE GetElementText \"\"\n"
+            "COMMAND": "[1778086652.115][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND GetElementText {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.28\"\n}\n",
+            "RESPONSE": "[1778086652.172][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE GetElementText \"\"\n"
         },
         {
-            "COMMAND": "[1778079647.801][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND GetElementText {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.30\"\n}\n",
-            "RESPONSE": "[1778079647.924][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE GetElementText \"\"\n"
+            "COMMAND": "[1778086652.181][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='checkbox']\"\n}\n",
+            "RESPONSE": "[1778086652.198][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.29\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.30\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.31\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.32\"\n} ]\n"
         },
         {
-            "COMMAND": "[1778079647.932][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND GetElementText {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.31\"\n}\n",
-            "RESPONSE": "[1778079647.973][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE GetElementText \"\"\n"
+            "COMMAND": "[1778086652.203][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND GetElementText {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.29\"\n}\n",
+            "RESPONSE": "[1778086652.216][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE GetElementText \"\"\n"
         },
         {
-            "COMMAND": "[1778079647.985][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND GetElementText {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.32\"\n}\n",
-            "RESPONSE": "[1778079648.017][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE GetElementText \"\"\n"
+            "COMMAND": "[1778086652.220][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND GetElementText {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.30\"\n}\n",
+            "RESPONSE": "[1778086652.233][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE GetElementText \"\"\n"
         },
         {
-            "COMMAND": "[1778079648.023][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listbox']\"\n}\n",
-            "RESPONSE": "[1778079648.041][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.33\"\n}\n"
+            "COMMAND": "[1778086652.237][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND GetElementText {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.31\"\n}\n",
+            "RESPONSE": "[1778086652.250][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE GetElementText \"\"\n"
         },
         {
-            "COMMAND": "[1778079648.080][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND IsElementEnabled {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.33\"\n}\n",
-            "RESPONSE": "[1778079648.089][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE IsElementEnabled true\n"
+            "COMMAND": "[1778086652.253][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND GetElementText {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.32\"\n}\n",
+            "RESPONSE": "[1778086652.265][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE GetElementText \"\"\n"
         },
         {
-            "COMMAND": "[1778079648.093][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND ClickElement {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.33\"\n}\n",
-            "RESPONSE": "[1778079648.204][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE ClickElement\n"
+            "COMMAND": "[1778086652.270][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listbox']\"\n}\n",
+            "RESPONSE": "[1778086652.284][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.33\"\n}\n"
         },
         {
-            "COMMAND": "[1778079648.208][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listbox']\"\n}\n",
-            "RESPONSE": "[1778079648.217][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.33\"\n}\n"
+            "COMMAND": "[1778086652.304][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND IsElementEnabled {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.33\"\n}\n",
+            "RESPONSE": "[1778086652.311][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE IsElementEnabled true\n"
         },
         {
-            "COMMAND": "[1778079648.235][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND IsElementEnabled {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.33\"\n}\n",
-            "RESPONSE": "[1778079648.242][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE IsElementEnabled true\n"
+            "COMMAND": "[1778086652.316][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND ClickElement {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.33\"\n}\n",
+            "RESPONSE": "[1778086652.416][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE ClickElement\n"
         },
         {
-            "COMMAND": "[1778079648.246][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND ClickElement {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.33\"\n}\n",
-            "RESPONSE": "[1778079648.309][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE ClickElement\n"
+            "COMMAND": "[1778086652.421][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@role='listbox']\"\n}\n",
+            "RESPONSE": "[1778086652.430][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.33\"\n}\n"
         },
         {
-            "COMMAND": "[1778079648.328][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//input[@type='date']\"\n}\n",
-            "RESPONSE": "[1778079648.348][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.10\"\n}\n"
+            "COMMAND": "[1778086652.449][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND IsElementEnabled {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.33\"\n}\n",
+            "RESPONSE": "[1778086652.459][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE IsElementEnabled true\n"
         },
         {
-            "COMMAND": "[1778079648.406][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND IsElementEnabled {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.10\"\n}\n",
-            "RESPONSE": "[1778079648.417][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE IsElementEnabled true\n"
+            "COMMAND": "[1778086652.463][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND ClickElement {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.33\"\n}\n",
+            "RESPONSE": "[1778086652.545][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE ClickElement\n"
         },
         {
-            "COMMAND": "[1778079648.424][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND TypeElement {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.10\",\n   \"text\": \"29/04/2026\",\n   \"value\": [ \"2\", \"9\", \"/\", \"0\", \"4\", \"/\", \"2\", \"0\", \"2\", \"6\" ]\n}\n",
-            "RESPONSE": "[1778079648.559][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE TypeElement\n"
+            "COMMAND": "[1778086652.564][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//input[@type='date']\"\n}\n",
+            "RESPONSE": "[1778086652.587][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.10\"\n}\n"
         },
         {
-            "COMMAND": "[1778079648.582][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//input[@aria-label='Hour']\"\n}\n",
-            "RESPONSE": "[1778079648.604][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.11\"\n}\n"
+            "COMMAND": "[1778086652.611][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND IsElementEnabled {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.10\"\n}\n",
+            "RESPONSE": "[1778086652.621][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE IsElementEnabled true\n"
         },
         {
-            "COMMAND": "[1778079648.640][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND ClearElement {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.11\"\n}\n",
-            "RESPONSE": "[1778079648.699][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE ClearElement\n"
+            "COMMAND": "[1778086652.626][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND TypeElement {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.10\",\n   \"text\": \"29/04/2026\",\n   \"value\": [ \"2\", \"9\", \"/\", \"0\", \"4\", \"/\", \"2\", \"0\", \"2\", \"6\" ]\n}\n",
+            "RESPONSE": "[1778086652.871][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE TypeElement\n"
         },
         {
-            "COMMAND": "[1778079648.703][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND TypeElement {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.11\",\n   \"text\": \"07\",\n   \"value\": [ \"0\", \"7\" ]\n}\n",
-            "RESPONSE": "[1778079648.776][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE TypeElement\n"
+            "COMMAND": "[1778086652.894][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//input[@aria-label='Hour']\"\n}\n",
+            "RESPONSE": "[1778086652.952][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.11\"\n}\n"
         },
         {
-            "COMMAND": "[1778079648.783][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//input[@aria-label='Minute']\"\n}\n",
-            "RESPONSE": "[1778079648.799][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.12\"\n}\n"
+            "COMMAND": "[1778086653.031][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND ClearElement {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.11\"\n}\n",
+            "RESPONSE": "[1778086653.131][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE ClearElement\n"
         },
         {
-            "COMMAND": "[1778079648.803][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND ClearElement {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.12\"\n}\n",
-            "RESPONSE": "[1778079648.838][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE ClearElement\n"
+            "COMMAND": "[1778086653.138][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND TypeElement {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.11\",\n   \"text\": \"07\",\n   \"value\": [ \"0\", \"7\" ]\n}\n",
+            "RESPONSE": "[1778086653.308][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE TypeElement\n"
         },
         {
-            "COMMAND": "[1778079648.842][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND TypeElement {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.12\",\n   \"text\": \"30\",\n   \"value\": [ \"3\", \"0\" ]\n}\n",
-            "RESPONSE": "[1778079648.932][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE TypeElement\n"
+            "COMMAND": "[1778086653.322][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//input[@aria-label='Minute']\"\n}\n",
+            "RESPONSE": "[1778086653.355][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.12\"\n}\n"
         },
         {
-            "COMMAND": "[1778079648.938][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[text()='Submit']\"\n}\n",
-            "RESPONSE": "[1778079648.953][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.68\"\n}\n"
+            "COMMAND": "[1778086653.368][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND ClearElement {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.12\"\n}\n",
+            "RESPONSE": "[1778086653.530][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE ClearElement\n"
         },
         {
-            "COMMAND": "[1778079648.973][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND IsElementEnabled {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.68\"\n}\n",
-            "RESPONSE": "[1778079648.982][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE IsElementEnabled true\n"
+            "COMMAND": "[1778086653.582][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND TypeElement {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.12\",\n   \"text\": \"30\",\n   \"value\": [ \"3\", \"0\" ]\n}\n",
+            "RESPONSE": "[1778086653.873][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE TypeElement\n"
         },
         {
-            "COMMAND": "[1778079648.985][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] COMMAND ClickElement {\n   \"id\": \"f.EDBF48BC7F647A57AC35358A1243DF2E.d.FA4CD660C1A31972B6F2D4FC5E139415.e.68\"\n}\n",
-            "RESPONSE": "[1778079649.083][INFO]: [a8cdd587e8cf99d96f3cc93508c2d24d] RESPONSE ClickElement\n"
+            "COMMAND": "[1778086653.889][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[text()='Submit']\"\n}\n",
+            "RESPONSE": "[1778086653.917][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.68\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778086653.985][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND IsElementEnabled {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.68\"\n}\n",
+            "RESPONSE": "[1778086654.107][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1778086654.138][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND ClickElement {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.DC69DB0A8C2975DC98FFFD235504AB7E.e.68\"\n}\n",
+            "RESPONSE": "[1778086654.469][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE ClickElement\n"
+        },
+        {
+            "COMMAND": "[1778086654.483][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(),'Thanks for your response')]\"\n}\n",
+            "RESPONSE": "[1778086654.502][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(text(),'Thanks for your response')]\"}\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778086655.038][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(),'Thanks for your response')]\"\n}\n",
+            "RESPONSE": "[1778086655.049][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(text(),'Thanks for your response')]\"}\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778086655.561][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(),'Thanks for your response')]\"\n}\n",
+            "RESPONSE": "[1778086655.575][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(text(),'Thanks for your response')]\"}\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778086656.089][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(),'Thanks for your response')]\"\n}\n",
+            "RESPONSE": "[1778086656.100][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(text(),'Thanks for your response')]\"}\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778086656.616][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(),'Thanks for your response')]\"\n}\n",
+            "RESPONSE": "[1778086656.624][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(text(),'Thanks for your response')]\"}\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778086657.133][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(),'Thanks for your response')]\"\n}\n",
+            "RESPONSE": "[1778086657.150][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(text(),'Thanks for your response')]\"}\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778086657.661][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(),'Thanks for your response')]\"\n}\n",
+            "RESPONSE": "[1778086657.673][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(text(),'Thanks for your response')]\"}\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778086658.181][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(),'Thanks for your response')]\"\n}\n",
+            "RESPONSE": "[1778086658.192][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(text(),'Thanks for your response')]\"}\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778086658.702][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(),'Thanks for your response')]\"\n}\n",
+            "RESPONSE": "[1778086658.711][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(text(),'Thanks for your response')]\"}\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778086659.229][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(),'Thanks for your response')]\"\n}\n",
+            "RESPONSE": "[1778086659.238][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(text(),'Thanks for your response')]\"}\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778086659.751][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(),'Thanks for your response')]\"\n}\n",
+            "RESPONSE": "[1778086659.760][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(text(),'Thanks for your response')]\"}\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778086660.282][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(),'Thanks for your response')]\"\n}\n",
+            "RESPONSE": "[1778086660.411][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(text(),'Thanks for your response')]\"}\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778086660.928][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(),'Thanks for your response')]\"\n}\n",
+            "RESPONSE": "[1778086660.939][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(text(),'Thanks for your response')]\"}\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778086661.469][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(),'Thanks for your response')]\"\n}\n",
+            "RESPONSE": "[1778086661.549][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(text(),'Thanks for your response')]\"}\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778086662.079][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(),'Thanks for your response')]\"\n}\n",
+            "RESPONSE": "[1778086662.095][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[contains(text(),'Thanks for your response')]\"}\n  (Session info: chrome=147.0.7727.138)\n"
+        },
+        {
+            "COMMAND": "[1778086662.622][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(),'Thanks for your response')]\"\n}\n",
+            "RESPONSE": "[1778086663.569][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.72C40B59D8E9799709E406032BFAD52D.d.F3FF78D2F801F4FF212B2EF5584D5803.e.167\"\n}\n"
+        },
+        {
+            "COMMAND": "[1778086663.603][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] COMMAND GetElementText {\n   \"id\": \"f.72C40B59D8E9799709E406032BFAD52D.d.F3FF78D2F801F4FF212B2EF5584D5803.e.167\"\n}\n",
+            "RESPONSE": "[1778086663.618][INFO]: [f5bdf339399fb3657fc68ab7054af6ee] RESPONSE GetElementText \"Thanks for your response, Automation Wizard!\"\n"
         }
     ]
 }
